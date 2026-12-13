@@ -66,6 +66,11 @@ Para verificar persistencia Redis real, proporcionar un `BFF_TEST_REDIS_URL` ded
 
 ## Docker local
 
+Desde la raiz del workspace, `Start-ACB.ps1` (Windows) o `Start-ACB.sh`
+(Linux/macOS) prepara los `.env`, los secretos, los certificados, la red
+`acb-net` y arranca el stack completo. Los pasos de esta seccion son para
+ejecutar solo este componente.
+
 Requiere Docker Desktop con el motor Linux, la red externa `acb-net` y certificados de la CA local en un directorio externo indicado por `ACB_TLS_DIR`. Copiar `.env.example` a `.env` y completar los secretos generados. El BFF alcanza Gateway mediante `https://api-gateway:5062` en `acb-net` y valida su certificado.
 
 ```sh
